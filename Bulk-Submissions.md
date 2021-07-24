@@ -21,6 +21,7 @@ Before you make a PR, you need to perform a duplicate check. This is to actually
 - Here is the merged .txt file of all the sentences currently on CV.
 - Go ahead and run a python compare script against the new batch .txt file of sentences. 
 - Only upload the txt file that has new sentences that have passed the check.
+
 You can now go ahead and send in your PR as follows:
 
 - git checkout -b add-batch-five-lug
